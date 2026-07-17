@@ -1,0 +1,23 @@
+USE [ExoApi]
+GO
+
+/****** Object:  Table [dbo].[Projetos]    Script Date: 15/07/2026 11:27:45 ******/
+SET ANSI_NULLS ON
+GO
+
+SET QUOTED_IDENTIFIER ON
+GO
+
+CREATE TABLE [dbo].[Projetos](
+	[Id] [int] IDENTITY(1,1) NOT NULL,
+	[NomeDoProjeto] [varchar](150) NOT NULL,
+	[Area] [varchar](150) NOT NULL,
+	[Status] [bit] NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[Id] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+
+
